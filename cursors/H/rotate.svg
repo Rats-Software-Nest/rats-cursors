@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Rotação</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 17 L51 12 Q53 10 54 13 L57 27 Q58 30 55 30 L41 27 Q39 27 41 24 L44 22 C36 15 25 15 18 24 Q15 28 12 25 Q9 23 12 19 C20 7 37 7 48 17 Z"/>
+    <g transform="rotate(180 32 32)"><path d="M48 17 L51 12 Q53 10 54 13 L57 27 Q58 30 55 30 L41 27 Q39 27 41 24 L44 22 C36 15 25 15 18 24 Q15 28 12 25 Q9 23 12 19 C20 7 37 7 48 17 Z"/></g>
+    <circle cx="32" cy="32" r="3" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+  </g>
+</svg>

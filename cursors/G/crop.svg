@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Recorte</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 6 Q14 6 14 9 V14 H9 Q6 14 6 17 Q6 20 9 20 H14 V45 Q14 50 19 50 H44 V55 Q44 58 47 58 Q50 58 50 55 V50 H55 Q58 50 58 47 Q58 44 55 44 H50 V19 Q50 14 45 14 H20 V9 Q20 6 17 6 Z M20 20 H44 V44 H20 Z" fill-rule="evenodd"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M27 32 H37 M32 27 V37"/>
+  </g>
+</svg>

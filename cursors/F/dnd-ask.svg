@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="9" data-hotspot-y="5">
+  <title>Perguntar</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 5 C17 8 39 19 47 31 C54 42 48 54 36 57 C23 60 11 54 7 43 C4 34 6 17 7 8 Q7 5 9 5 Z"/>
+    <path d="M46 34 C54 34 58 39 58 46 C58 53 53 57 46 57 H43 L35 59 L37 53 Q34 50 34 46 C34 39 39 34 46 34 Z"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="2.5" d="M42 42 Q42 39 46 39 Q50 39 50 42 Q50 44 47 46 L46 48"/>
+    <circle cx="46" cy="52" r="1.25" fill="#F0EDE5" stroke="none" stroke-width="2"/>
+  </g>
+</svg>

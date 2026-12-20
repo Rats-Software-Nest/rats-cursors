@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="27" data-hotspot-y="26">
+  <title>Reduzir</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 39 L40 35 L55 48 Q59 53 55 57 Q52 59 48 55 Z"/>
+    <circle cx="27" cy="26" r="17" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="3" d="M19 26 H35"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="5">
+  <title>Alternativo</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 5 Q34 5 39 15 C44 24 52 36 52 44 C52 52 44 57 32 57 C19 57 12 52 12 43 C12 33 23 15 29 7 Q31 5 32 5 Z"/>
+  </g>
+</svg>
