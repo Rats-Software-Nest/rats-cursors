@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Rotação horária</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(2 2) scale(.94)"><path d="M50 17 L55 11 Q57 9 57 13 V30 Q57 32 55 32 H38 Q35 32 37 29 L43 23 Q37 16 28 18 C17 20 12 32 17 42 C21 51 32 54 42 49 Q47 46 49 51 Q51 54 46 57 C32 64 14 58 9 45 C2 30 10 13 24 10 Q39 6 50 17 Z"/></g>
+  </g>
+</svg>

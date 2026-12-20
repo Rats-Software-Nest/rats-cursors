@@ -1,0 +1,82 @@
+name: Docs
+
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    branches: [develop, main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Documentação
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r docs/requirements.txt
+      - run: sphinx-build -W --keep-going -b html docs /tmp/rats-cursors-docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentation
+          path: /tmp/rats-cursors-docs
+
+  publish:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: rats-cursors-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: documentation
+          path: /tmp/rats-cursors-docs
+      - name: Atualizar os canais de documentação
+        shell: bash
+        run: |
+          channel=develop
+          if [[ "$GITHUB_REF_NAME" == main ]]; then
+            version=$(cat VERSION)
+            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            channel="v$version"
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [[ -n $(git ls-remote origin refs/heads/gh-pages) ]]; then
+            git fetch origin gh-pages
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan gh-pages
+          fi
+          rm -rf -- "$channel"
+          mv /tmp/rats-cursors-docs "$channel"
+          touch .nojekyll
+          if [[ "$channel" != develop || ! -e index.html ]]; then
+            printf '<!doctype html>\n<meta http-equiv="refresh" content="0; url=%s/">\n<a href="%s/">Documentação</a>\n' "$channel" "$channel" > index.html
+          fi
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Publica documentação $channel"
+            git push origin HEAD:gh-pages
+          fi
+          mkdir /tmp/rats-cursors-pages
+          git archive HEAD | tar -x -C /tmp/rats-cursors-pages
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/rats-cursors-pages
+      - uses: actions/deploy-pages@v4
+        id: deployment

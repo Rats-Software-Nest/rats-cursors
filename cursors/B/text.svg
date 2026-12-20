@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Texto horizontal</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 9 H44 Q48 9 48 13 Q48 17 44 17 H40 Q36 17 36 21 V43 Q36 47 40 47 H44 Q48 47 48 51 Q48 55 44 55 H20 Q16 55 16 51 Q16 47 20 47 H24 Q28 47 28 43 V21 Q28 17 24 17 H20 Q16 17 16 13 Q16 9 20 9 Z"/>
+  </g>
+</svg>

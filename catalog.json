@@ -1,0 +1,535 @@
+{
+  "size": 64,
+  "groups": {
+    "A": "Navegação",
+    "B": "Texto",
+    "C": "Processamento",
+    "D": "Movimentação",
+    "E": "Redimensionamento",
+    "F": "Arrastar e soltar",
+    "G": "Ferramentas",
+    "H": "Estados especiais"
+  },
+  "cursors": [
+    {
+      "id": 1,
+      "group": "A",
+      "name": "default",
+      "label": "Padrão",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 2,
+      "group": "A",
+      "name": "alternate",
+      "label": "Alternativo",
+      "hotspot": [
+        32,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "group": "A",
+      "name": "pointer",
+      "label": "Link",
+      "hotspot": [
+        25,
+        7
+      ]
+    },
+    {
+      "id": 4,
+      "group": "A",
+      "name": "help",
+      "label": "Ajuda",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "group": "A",
+      "name": "context-menu",
+      "label": "Menu contextual",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 6,
+      "group": "B",
+      "name": "text",
+      "label": "Texto horizontal",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 7,
+      "group": "B",
+      "name": "vertical-text",
+      "label": "Texto vertical",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 8,
+      "group": "C",
+      "name": "wait",
+      "label": "Ocupado",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 9,
+      "group": "C",
+      "name": "progress",
+      "label": "Progresso",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 10,
+      "group": "C",
+      "name": "background-task",
+      "label": "Processamento em segundo plano",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 11,
+      "group": "D",
+      "name": "move",
+      "label": "Mover",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 12,
+      "group": "D",
+      "name": "grab",
+      "label": "Capturar",
+      "hotspot": [
+        34,
+        43
+      ]
+    },
+    {
+      "id": 13,
+      "group": "D",
+      "name": "grabbing",
+      "label": "Arrastando",
+      "hotspot": [
+        34,
+        37
+      ]
+    },
+    {
+      "id": 14,
+      "group": "D",
+      "name": "all-scroll",
+      "label": "Rolagem automática",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 15,
+      "group": "E",
+      "name": "n-resize",
+      "label": "Norte",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 16,
+      "group": "E",
+      "name": "ne-resize",
+      "label": "Nordeste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 17,
+      "group": "E",
+      "name": "e-resize",
+      "label": "Leste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 18,
+      "group": "E",
+      "name": "se-resize",
+      "label": "Sudeste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 19,
+      "group": "E",
+      "name": "s-resize",
+      "label": "Sul",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 20,
+      "group": "E",
+      "name": "sw-resize",
+      "label": "Sudoeste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 21,
+      "group": "E",
+      "name": "w-resize",
+      "label": "Oeste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 22,
+      "group": "E",
+      "name": "nw-resize",
+      "label": "Noroeste",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 23,
+      "group": "E",
+      "name": "ew-resize",
+      "label": "Horizontal",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 24,
+      "group": "E",
+      "name": "ns-resize",
+      "label": "Vertical",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 25,
+      "group": "E",
+      "name": "nesw-resize",
+      "label": "Diagonal NE–SO",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 26,
+      "group": "E",
+      "name": "nwse-resize",
+      "label": "Diagonal NO–SE",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 27,
+      "group": "E",
+      "name": "row-resize",
+      "label": "Linha",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 28,
+      "group": "E",
+      "name": "col-resize",
+      "label": "Coluna",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 29,
+      "group": "F",
+      "name": "copy",
+      "label": "Copiar",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 30,
+      "group": "F",
+      "name": "dnd-move",
+      "label": "Mover",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 31,
+      "group": "F",
+      "name": "alias",
+      "label": "Vincular",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 32,
+      "group": "F",
+      "name": "dnd-ask",
+      "label": "Perguntar",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 33,
+      "group": "F",
+      "name": "no-drop",
+      "label": "Rejeitar",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": 34,
+      "group": "G",
+      "name": "crosshair",
+      "label": "Precisão",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 35,
+      "group": "G",
+      "name": "cross",
+      "label": "Cruz",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 36,
+      "group": "G",
+      "name": "selection",
+      "label": "Seleção",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 37,
+      "group": "G",
+      "name": "pencil",
+      "label": "Lápis",
+      "hotspot": [
+        7,
+        57
+      ]
+    },
+    {
+      "id": 38,
+      "group": "G",
+      "name": "brush",
+      "label": "Pincel",
+      "hotspot": [
+        7,
+        57
+      ]
+    },
+    {
+      "id": 39,
+      "group": "G",
+      "name": "eraser",
+      "label": "Borracha",
+      "hotspot": [
+        16,
+        55
+      ]
+    },
+    {
+      "id": 40,
+      "group": "G",
+      "name": "eyedropper",
+      "label": "Conta-gotas",
+      "hotspot": [
+        8,
+        56
+      ]
+    },
+    {
+      "id": 41,
+      "group": "G",
+      "name": "crop",
+      "label": "Recorte",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 42,
+      "group": "G",
+      "name": "zoom-in",
+      "label": "Ampliar",
+      "hotspot": [
+        27,
+        26
+      ]
+    },
+    {
+      "id": 43,
+      "group": "G",
+      "name": "zoom-out",
+      "label": "Reduzir",
+      "hotspot": [
+        27,
+        26
+      ]
+    },
+    {
+      "id": 44,
+      "group": "H",
+      "name": "not-allowed",
+      "label": "Proibido",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 45,
+      "group": "H",
+      "name": "unavailable",
+      "label": "Indisponível",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 46,
+      "group": "H",
+      "name": "cell",
+      "label": "Célula",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 47,
+      "group": "H",
+      "name": "target",
+      "label": "Mira",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 48,
+      "group": "H",
+      "name": "rotate",
+      "label": "Rotação",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 49,
+      "group": "H",
+      "name": "rotate-cw",
+      "label": "Rotação horária",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 50,
+      "group": "H",
+      "name": "rotate-ccw",
+      "label": "Rotação anti-horária",
+      "hotspot": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 51,
+      "group": "H",
+      "name": "open-hand",
+      "label": "Mão aberta",
+      "hotspot": [
+        33,
+        42
+      ]
+    },
+    {
+      "id": 52,
+      "group": "H",
+      "name": "closed-hand",
+      "label": "Mão fechada",
+      "hotspot": [
+        34,
+        39
+      ]
+    }
+  ]
+}
