@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR" data-content_root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Decisões e arquitetura &#8212; Documentação rats-cursors 0.1.0</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="../_static/alabaster.css?v=27fed22d" />
+    <link rel="stylesheet" type="text/css" href="../_static/rats-original.css?v=919dae46" />
+    <script src="../_static/documentation_options.js?v=2346ddef"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/translations.js?v=71a39b36"></script>
+    <link rel="index" title="Índice" href="../genindex.html" />
+    <link rel="search" title="Buscar" href="../search.html" />
+    <link rel="next" title="Contribuição e validação" href="../development/contributing.html" />
+    <link rel="prev" title="Catálogo e hotspots" href="../reference/catalog.html" />
+   
+  <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="decisoes-e-arquitetura">
+<h1>Decisões e arquitetura<a class="headerlink" href="#decisoes-e-arquitetura" title="Link para este cabeçalho">¶</a></h1>
+<section id="direcao-aprovada">
+<h2>Direção aprovada<a class="headerlink" href="#direcao-aprovada" title="Link para este cabeçalho">¶</a></h2>
+<p>A conversa <a class="reference external" href="https://chatgpt.com/c/6b271e8e-0cc4-83e8-aea8-cddab89fe2b0">Definição de cursor desktop</a> registra em 20/12/2026 a aprovação para produzir o catálogo de 52 cursores em oito grupos no estilo Oreo-inspired. A assinatura é a gota assimétrica sem haste, com volume em carvão e contorno arredondado creme. Dourado sinaliza processamento. A margem de referência é 4 unidades, com contornos de 2 e símbolos internos de 3 sujeitos a correção óptica.</p>
+</section>
+<section id="contrato-implementado">
+<h2>Contrato implementado<a class="headerlink" href="#contrato-implementado" title="Link para este cabeçalho">¶</a></h2>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">catalog.json</span></code> contém o tamanho da grade, a sequência dos grupos e o catálogo ordenado. Cada entrada registra ID numérico, grupo, nome canônico, título e hotspot inteiro.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cursors/</span></code> contém as fontes vetoriais. Cada SVG é autocontido e repete o hotspot nos atributos <code class="docutils literal notranslate"><span class="pre">data-hotspot-x</span></code> e <code class="docutils literal notranslate"><span class="pre">data-hotspot-y</span></code>. As fontes de processamento são quadros estáticos.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">scripts/</span></code> valida o contrato e gera a prancha. As falhas de validação identificam o arquivo e a propriedade pertinente.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">docs/</span></code> é compilado com Sphinx e MyST. O workflow documenta o desenvolvimento em <code class="docutils literal notranslate"><span class="pre">develop/</span></code> e reserva <code class="docutils literal notranslate"><span class="pre">v&lt;versão&gt;/</span></code> para publicações estáveis a partir de <code class="docutils literal notranslate"><span class="pre">main</span></code>.</p></li>
+</ul>
+<p>O recorte atual entrega apenas o material-fonte. A conversa registra variantes, aliases, exportação e integração com <code class="docutils literal notranslate"><span class="pre">rats-assets</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-theme</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-input</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-config</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-widgets</span></code> e <code class="docutils literal notranslate"><span class="pre">rats-desktop</span></code> como etapas posteriores.</p>
+</section>
+<section id="revisao-visual">
+<h2>Revisão visual<a class="headerlink" href="#revisao-visual" title="Link para este cabeçalho">¶</a></h2>
+<p>A conversa recuperada trouxe a especificação textual e os estudos de processamento. A comparação direta com a imagem da última prancha aprovada aguarda acesso à imagem original.</p>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="../index.html">rats-cursors</a></h1>
+
+
+
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Ir" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navegação</h3>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../guide/use.html">Usar e conferir as fontes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/catalog.html">Catálogo e hotspots</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Decisões e arquitetura</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#direcao-aprovada">Direção aprovada</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#contrato-implementado">Contrato implementado</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#revisao-visual">Revisão visual</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../development/contributing.html">Contribuição e validação</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/license.html">Licenciamento e procedência</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="../index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="../reference/catalog.html" title="capítulo anterior">Catálogo e hotspots</a></li>
+      <li>Next: <a href="../development/contributing.html" title="próximo capítulo">Contribuição e validação</a></li>
+  </ul></li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 8.2.3</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="../_sources/architecture/decisoes.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

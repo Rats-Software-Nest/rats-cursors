@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR" data-content_root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Contribuição e validação &#8212; Documentação rats-cursors 0.1.0</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="../_static/alabaster.css?v=27fed22d" />
+    <link rel="stylesheet" type="text/css" href="../_static/rats-original.css?v=919dae46" />
+    <script src="../_static/documentation_options.js?v=2346ddef"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/translations.js?v=71a39b36"></script>
+    <link rel="index" title="Índice" href="../genindex.html" />
+    <link rel="search" title="Buscar" href="../search.html" />
+    <link rel="next" title="Licenciamento e procedência" href="../reference/license.html" />
+    <link rel="prev" title="Decisões e arquitetura" href="../architecture/decisoes.html" />
+   
+  <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="contribuicao-e-validacao">
+<h1>Contribuição e validação<a class="headerlink" href="#contribuicao-e-validacao" title="Link para este cabeçalho">¶</a></h1>
+<p>Use Python 3.12 no Linux. A renderização precisa da biblioteca Cairo do sistema, disponível no Ubuntu no pacote <code class="docutils literal notranslate"><span class="pre">libcairo2</span></code>. Use o arquivo local da Monaspice Xe Nerd Font Mono para reproduzir os rótulos da prancha.</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
+.<span class="w"> </span>.venv/bin/activate
+python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt<span class="w"> </span>-r<span class="w"> </span>docs/requirements.txt
+python<span class="w"> </span>scripts/validate.py
+python<span class="w"> </span>scripts/board.py<span class="w"> </span>--font<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>fc-match<span class="w"> </span>-f<span class="w"> </span><span class="s1">'%{file}'</span><span class="w"> </span><span class="s1">'MonaspiceXe Nerd Font Mono'</span><span class="k">)</span><span class="s2">"</span>
+sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span class="w"> </span>-b<span class="w"> </span>html<span class="w"> </span>docs<span class="w"> </span>docs/_build/html
+</pre></div>
+</div>
+<p>O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha indica a propriedade que precisa de correção.</p>
+<p>Abra PR para <code class="docutils literal notranslate"><span class="pre">develop</span></code> a partir do worktree de implementação. Revise o diff e confira os checks <strong>Catálogo SVG</strong> e <strong>Documentação</strong> antes do merge. A política vigente do ecossistema permite revisão pelo próprio autor.</p>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="../index.html">rats-cursors</a></h1>
+
+
+
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Ir" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navegação</h3>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../guide/use.html">Usar e conferir as fontes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/catalog.html">Catálogo e hotspots</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../architecture/decisoes.html">Decisões e arquitetura</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Contribuição e validação</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/license.html">Licenciamento e procedência</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="../index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="../architecture/decisoes.html" title="capítulo anterior">Decisões e arquitetura</a></li>
+      <li>Next: <a href="../reference/license.html" title="próximo capítulo">Licenciamento e procedência</a></li>
+  </ul></li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 8.2.3</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="../_sources/development/contributing.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>
