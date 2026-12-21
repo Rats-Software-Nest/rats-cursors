@@ -40,20 +40,23 @@
 <section id="direcao-aprovada">
 <h2>Direção aprovada<a class="headerlink" href="#direcao-aprovada" title="Link para este cabeçalho">¶</a></h2>
 <p>A conversa <a class="reference external" href="https://chatgpt.com/c/6b271e8e-0cc4-83e8-aea8-cddab89fe2b0">Definição de cursor desktop</a> registra em 20/12/2026 a aprovação para produzir o catálogo de 52 cursores em oito grupos no estilo Oreo-inspired. A assinatura é a gota assimétrica sem haste, com volume em carvão e contorno arredondado creme. Dourado sinaliza processamento. A margem de referência é 4 unidades, com contornos de 2 e símbolos internos de 3 sujeitos a correção óptica.</p>
+<p>Em 21/12/2026, o mantenedor confirmou nesta sessão as quatro variantes do <a class="reference external" href="https://github.com/Rats-Software-Nest/rats-cursors/pull/2">PR #2</a>: Charcoal e Cream, cada uma para destros e canhotos.</p>
 </section>
 <section id="contrato-implementado">
 <h2>Contrato implementado<a class="headerlink" href="#contrato-implementado" title="Link para este cabeçalho">¶</a></h2>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">catalog.json</span></code> contém o tamanho da grade, a sequência dos grupos e o catálogo ordenado. Cada entrada registra ID numérico, grupo, nome canônico, título e hotspot inteiro.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">cursors/</span></code> contém as fontes vetoriais. Cada SVG é autocontido e repete o hotspot nos atributos <code class="docutils literal notranslate"><span class="pre">data-hotspot-x</span></code> e <code class="docutils literal notranslate"><span class="pre">data-hotspot-y</span></code>. As fontes de processamento são quadros estáticos.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">scripts/</span></code> valida o contrato e gera a prancha. As falhas de validação identificam o arquivo e a propriedade pertinente.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">scripts/</span></code> valida o contrato, gera a prancha e compila Xcursor. Os metadados <code class="docutils literal notranslate"><span class="pre">data-role</span></code> nos SVGs marcam os elementos espelháveis, os distintivos e os elementos animados. A paleta e a orientação são aplicadas durante a geração.</p></li>
+<li><p>A rasterização converte a grade vetorial em PNG. O hotspot de um elemento espelhado tem coordenada horizontal <code class="docutils literal notranslate"><span class="pre">64</span> <span class="pre">-</span> <span class="pre">x</span></code>. Cada coordenada é escalada pelo tamanho dividido por 64 e arredondada para o inteiro mais próximo, com metades para cima.</p></li>
+<li><p>A libXcursor relê os binários após a compilação. A validação compara dimensões, ordem, hotspots, máscaras alfa e duração dos quadros animados. Os arquivos .tar.gz preservam os aliases como links relativos.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">docs/</span></code> é compilado com Sphinx e MyST. O workflow documenta o desenvolvimento em <code class="docutils literal notranslate"><span class="pre">develop/</span></code> e reserva <code class="docutils literal notranslate"><span class="pre">v&lt;versão&gt;/</span></code> para publicações estáveis a partir de <code class="docutils literal notranslate"><span class="pre">main</span></code>.</p></li>
 </ul>
-<p>O recorte atual entrega apenas o material-fonte. A conversa registra variantes, aliases, exportação e integração com <code class="docutils literal notranslate"><span class="pre">rats-assets</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-theme</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-input</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-config</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-widgets</span></code> e <code class="docutils literal notranslate"><span class="pre">rats-desktop</span></code> como etapas posteriores.</p>
+<p>A compilação entrega quatro variantes vetoriais, temas Xcursor multiescala e pacotes de desenvolvimento. A integração com <code class="docutils literal notranslate"><span class="pre">rats-assets</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-theme</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-input</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-config</span></code>, <code class="docutils literal notranslate"><span class="pre">rats-widgets</span></code> e <code class="docutils literal notranslate"><span class="pre">rats-desktop</span></code> segue para etapas posteriores.</p>
 </section>
 <section id="revisao-visual">
 <h2>Revisão visual<a class="headerlink" href="#revisao-visual" title="Link para este cabeçalho">¶</a></h2>
-<p>A conversa recuperada trouxe a especificação textual e os estudos de processamento. A comparação direta com a imagem da última prancha aprovada aguarda acesso à imagem original.</p>
+<p>O mantenedor aceitou a especificação textual como referência para integrar o catálogo inicial. <a class="reference external" href="https://github.com/Rats-Software-Nest/rats-cursors/pull/1">PR #1</a></p>
 </section>
 </section>
 
@@ -85,6 +88,7 @@
 <script>document.getElementById('searchbox').style.display = "block"</script><h3>Navegação</h3>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../guide/use.html">Usar e conferir as fontes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guide/xcursor.html">Compilar e instalar Xcursor</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../reference/catalog.html">Catálogo e hotspots</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Decisões e arquitetura</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#direcao-aprovada">Direção aprovada</a></li>

@@ -37,16 +37,19 @@
             
   <section id="contribuicao-e-validacao">
 <h1>Contribuição e validação<a class="headerlink" href="#contribuicao-e-validacao" title="Link para este cabeçalho">¶</a></h1>
-<p>Use Python 3.12 no Linux. A renderização precisa da biblioteca Cairo do sistema, disponível no Ubuntu no pacote <code class="docutils literal notranslate"><span class="pre">libcairo2</span></code>. Use o arquivo local da Monaspice Xe Nerd Font Mono para reproduzir os rótulos da prancha.</p>
+<p>Use Python 3.12 no Linux. A renderização e a compilação Xcursor usam <code class="docutils literal notranslate"><span class="pre">libcairo2</span></code>, <code class="docutils literal notranslate"><span class="pre">libxcursor1</span></code> e <code class="docutils literal notranslate"><span class="pre">x11-apps</span></code> no Ubuntu. Use o arquivo local da Monaspice Xe Nerd Font Mono para reproduzir os rótulos da prancha.</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 .<span class="w"> </span>.venv/bin/activate
 python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt<span class="w"> </span>-r<span class="w"> </span>docs/requirements.txt
 python<span class="w"> </span>scripts/validate.py
+<span class="nv">PYTHONPATH</span><span class="o">=</span>scripts<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>unittest<span class="w"> </span>discover<span class="w"> </span>-s<span class="w"> </span>tests
+python<span class="w"> </span>scripts/xcursor.py
+python<span class="w"> </span>scripts/xcursor.py<span class="w"> </span>--static<span class="w"> </span>--output<span class="w"> </span>dist/xcursor-static
 python<span class="w"> </span>scripts/board.py<span class="w"> </span>--font<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>fc-match<span class="w"> </span>-f<span class="w"> </span><span class="s1">'%{file}'</span><span class="w"> </span><span class="s1">'MonaspiceXe Nerd Font Mono'</span><span class="k">)</span><span class="s2">"</span>
 sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span class="w"> </span>-b<span class="w"> </span>html<span class="w"> </span>docs<span class="w"> </span>docs/_build/html
 </pre></div>
 </div>
-<p>O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha indica a propriedade que precisa de correção.</p>
+<p>O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha identifica a propriedade que precisa de correção. A compilação relê com libXcursor os sete tamanhos de cada cursor para verificar dimensões, ordem, hotspots, transparência e, em animações, duração dos quadros.</p>
 <p>Abra PR para <code class="docutils literal notranslate"><span class="pre">develop</span></code> a partir do worktree de implementação. Revise o diff e confira os checks <strong>Catálogo SVG</strong> e <strong>Documentação</strong> antes do merge. A política vigente do ecossistema permite revisão pelo próprio autor.</p>
 </section>
 
@@ -78,6 +81,7 @@ sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span 
 <script>document.getElementById('searchbox').style.display = "block"</script><h3>Navegação</h3>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../guide/use.html">Usar e conferir as fontes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guide/xcursor.html">Compilar e instalar Xcursor</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../reference/catalog.html">Catálogo e hotspots</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../architecture/decisoes.html">Decisões e arquitetura</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Contribuição e validação</a></li>
