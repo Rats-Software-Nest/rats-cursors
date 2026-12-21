@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Proibido</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="23" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="5" d="M17 47 L47 17"/>
+  </g>
+</svg>

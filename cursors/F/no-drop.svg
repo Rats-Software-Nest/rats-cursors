@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="9" data-hotspot-y="5">
+  <title>Rejeitar</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path data-role="mirror" d="M9 5 C17 8 39 19 47 31 C54 42 48 54 36 57 C23 60 11 54 7 43 C4 34 6 17 7 8 Q7 5 9 5 Z"/>
+    <g data-role="badge" data-anchor-x="46">
+      <circle cx="46" cy="46" r="12" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+      <path fill="none" stroke="#F0EDE5" stroke-width="3" d="M40 52 L52 40"/>
+    </g>
+  </g>
+</svg>

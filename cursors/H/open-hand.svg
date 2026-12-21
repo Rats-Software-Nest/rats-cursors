@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="33" data-hotspot-y="42">
+  <title>Mão aberta</title>
+  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 38 L12 27 Q9 23 12 21 Q15 19 18 23 L24 30 L19 14 Q18 10 22 9 Q25 8 27 12 L31 26 L31 9 Q31 5 35 5 Q39 5 39 9 V26 L44 14 Q46 10 49 12 Q53 13 51 18 L47 32 L51 29 Q55 26 57 29 Q60 32 55 37 L49 46 Q47 56 39 57 H29 Q23 55 20 50 Z"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M24 34 Q32 30 40 33 M26 40 Q33 40 36 48"/>
+  </g>
+</svg>

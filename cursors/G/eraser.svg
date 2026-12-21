@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="16" data-hotspot-y="55">
+  <title>Borracha</title>
+  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 45 Q5 42 8 38 L35 11 Q39 7 44 11 L55 22 Q59 26 55 31 L32 54 Q31 55 27 55 H18 Q15 55 13 53 Z"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M20 26 L40 46"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M16 55 H51"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Rolagem automática</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="25" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+    <path fill="none" stroke="#F0EDE5" stroke-width="3" d="M27 18 L32 13 L37 18 M46 27 L51 32 L46 37 M37 46 L32 51 L27 46 M18 37 L13 32 L18 27"/>
+    <circle cx="32" cy="32" r="4" fill="#F0EDE5" stroke="none" stroke-width="2"/>
+  </g>
+</svg>

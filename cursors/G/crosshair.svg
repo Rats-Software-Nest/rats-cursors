@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Precisão</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="12" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
+    <rect x="29" y="5" width="6" height="16" rx="3"/>
+    <rect x="29" y="43" width="6" height="16" rx="3"/>
+    <rect x="5" y="29" width="16" height="6" rx="3"/>
+    <rect x="43" y="29" width="16" height="6" rx="3"/>
+    <circle cx="32" cy="32" r="2" fill="#F0EDE5" stroke="none" stroke-width="2"/>
+  </g>
+</svg>

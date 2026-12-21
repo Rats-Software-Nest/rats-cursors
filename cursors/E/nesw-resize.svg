@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Diagonal NE–SO</title>
+  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(45 32 32)"><path d="M30 7 Q32 5 34 7 L46 19 Q49 22 45 23 H37 V41 H45 Q49 42 46 45 L34 57 Q32 59 30 57 L18 45 Q15 42 19 41 H27 V23 H19 Q15 22 18 19 Z"/></g>
+  </g>
+</svg>
