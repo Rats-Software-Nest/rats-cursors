@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SVG = "{http://www.w3.org/2000/svg}"
 CHARCOAL, CREAM, GOLD = "#282828", "#F0EDE5", "#D79921"
 GROUP_SIZES = dict(zip("ABCDEFGH", (5, 2, 3, 4, 14, 5, 10, 9)))
+SIZES = (16, 24, 32, 48, 64, 96, 128)
 PROCESSING = {"wait", "progress", "background-task"}
 
 
@@ -30,7 +31,10 @@ def svg_file(cursor):
 
 
 def render(path, size):
-    svg = path.read_bytes()
+    return render_svg(path.read_bytes(), size)
+
+
+def render_svg(svg, size):
     png = cairosvg.svg2png(bytestring=svg, output_width=size, output_height=size)
     with Image.open(BytesIO(png)) as image:
         return image.convert("RGBA")
@@ -81,7 +85,7 @@ def validate():
                 f"Hotspot inválido em {cursor['name']}")
         inspect_svg(svg_file(cursor), cursor)
 
-    for size in (16, 24, 32, 48, 64, 96, 128):
+    for size in SIZES:
         seen = {}
         for cursor in cursors:
             path = svg_file(cursor)

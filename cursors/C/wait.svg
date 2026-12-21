@@ -3,6 +3,6 @@
   <title>Ocupado</title>
   <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="32" cy="32" r="23" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
-    <path fill="none" stroke="#D79921" stroke-width="4" d="M32 9 A23 23 0 0 1 55 32"/>
+    <path data-role="rotor" data-center="32 32" fill="none" stroke="#D79921" stroke-width="4" d="M32 9 A23 23 0 0 1 55 32"/>
   </g>
 </svg>

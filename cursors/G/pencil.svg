@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="7" data-hotspot-y="57">
   <title>Lápis</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 57 L11 43 L45 9 Q49 5 53 9 L55 11 Q59 15 55 19 L21 53 Z"/>
     <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M11 43 L21 53 M40 14 L50 24 M9 51 L13 55"/>
   </g>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="34" data-hotspot-y="39">
   <title>Mão fechada</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14 30 Q14 24 20 23 Q19 17 26 16 Q26 11 33 12 Q38 10 42 15 Q48 16 50 22 Q55 26 54 34 L51 43 Q49 53 40 55 H25 Q20 53 18 47 L12 39 Q9 33 14 30 Z"/>
     <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M20 23 Q22 19 27 20 H39 Q44 20 45 24 M17 29 Q22 26 29 28 L37 32 Q41 34 39 38 Q37 42 33 40 L27 37 M20 40 Q25 39 29 46"/>
   </g>

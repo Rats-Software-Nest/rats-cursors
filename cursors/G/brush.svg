@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="7" data-hotspot-y="57">
   <title>Pincel</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M20 39 L42 14 Q51 5 55 9 Q59 13 50 22 L26 46 Z"/>
     <path d="M7 57 Q13 53 13 46 C13 39 22 35 27 41 C33 49 24 57 7 57 Z"/>
     <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M32 27 L39 33"/>

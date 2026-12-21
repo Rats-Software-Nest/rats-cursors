@@ -8,10 +8,12 @@ A conversa [Definição de cursor desktop](https://chatgpt.com/c/6b271e8e-0cc4-8
 
 - `catalog.json` contém o tamanho da grade, a sequência dos grupos e o catálogo ordenado. Cada entrada registra ID numérico, grupo, nome canônico, título e hotspot inteiro.
 - `cursors/` contém as fontes vetoriais. Cada SVG é autocontido e repete o hotspot nos atributos `data-hotspot-x` e `data-hotspot-y`. As fontes de processamento são quadros estáticos.
-- `scripts/` valida o contrato e gera a prancha. As falhas de validação identificam o arquivo e a propriedade pertinente.
+- `scripts/` valida o contrato, gera a prancha e compila Xcursor. Os metadados `data-role` nos SVGs marcam os elementos espelháveis, os distintivos e os elementos animados. A paleta e a orientação são aplicadas durante a geração.
+- A rasterização converte a grade vetorial em PNG. O hotspot de um elemento espelhado tem coordenada horizontal `64 - x`. Cada coordenada é escalada pelo tamanho dividido por 64 e arredondada para o inteiro mais próximo, com metades para cima.
+- A libXcursor relê os binários após a compilação. A validação compara dimensões, ordem, hotspots, máscaras alfa e duração dos quadros animados. Os arquivos .tar.gz preservam os aliases como links relativos.
 - `docs/` é compilado com Sphinx e MyST. O workflow documenta o desenvolvimento em `develop/` e reserva `v<versão>/` para publicações estáveis a partir de `main`.
 
-O recorte atual entrega apenas o material-fonte. A conversa registra variantes, aliases, exportação e integração com `rats-assets`, `rats-theme`, `rats-input`, `rats-config`, `rats-widgets` e `rats-desktop` como etapas posteriores.
+A compilação entrega quatro variantes vetoriais, temas Xcursor multiescala e pacotes de desenvolvimento. A integração com `rats-assets`, `rats-theme`, `rats-input`, `rats-config`, `rats-widgets` e `rats-desktop` segue para etapas posteriores.
 
 ## Revisão visual
 
