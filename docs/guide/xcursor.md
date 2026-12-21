@@ -31,13 +31,13 @@ Os artefatos `xcursor-pacotes`, `xcursor-pacotes-estaticos` e `xcursor-variantes
 
 ## Instalar no perfil do usuário
 
-Verifique os pacotes na pasta que contém `SHA256SUMS` e extraia o tema desejado:
+O caminho da instalação precisa fazer parte da busca da libXcursor. No GNOME/X11 verificado, o diretório de temas do usuário é `~/.icons`. Verifique os pacotes na pasta que contém `SHA256SUMS` e extraia o tema desejado:
 
 ```sh
 cd dist/xcursor/packages
 sha256sum -c SHA256SUMS
-mkdir -p "$HOME/.local/share/icons"
-tar -xzf rats-original-charcoal.tar.gz -C "$HOME/.local/share/icons"
+mkdir -p "$HOME/.icons"
+tar -xzf rats-original-charcoal.tar.gz -C "$HOME/.icons"
 ```
 
 Selecione **rats Original Charcoal** na configuração de cursores do ambiente gráfico. Em uma sessão GNOME, o comando equivalente para tema e tamanho é:
@@ -46,5 +46,7 @@ Selecione **rats Original Charcoal** na configuração de cursores do ambiente g
 gsettings set org.gnome.desktop.interface cursor-theme 'rats-original-charcoal'
 gsettings set org.gnome.desktop.interface cursor-size 24
 ```
+
+Se o tema já estiver em `~/.local/share/icons` e o X11 exibir uma seta genérica, adicione em `~/.icons` um link para a pasta do tema e selecione-o de novo. Reabra aplicativos que continuarem exibindo o cursor anterior.
 
 Os aliases legados do tema apontam para os binários canônicos dentro de `cursors/`. Preserve os links simbólicos ao copiar um tema instalado. O tema declara Adwaita como herança para nomes ausentes.

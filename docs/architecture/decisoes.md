@@ -4,6 +4,8 @@
 
 A conversa [Definição de cursor desktop](https://chatgpt.com/c/6b271e8e-0cc4-83e8-aea8-cddab89fe2b0) registra em 20/12/2026 a aprovação para produzir o catálogo de 52 cursores em oito grupos no estilo Oreo-inspired. A assinatura é a gota assimétrica sem haste, com volume em carvão e contorno arredondado creme. Dourado sinaliza processamento. A margem de referência é 4 unidades, com contornos de 2 e símbolos internos de 3 sujeitos a correção óptica.
 
+Em 21/12/2026, o mantenedor confirmou nesta sessão as quatro variantes do [PR #2](https://github.com/Rats-Software-Nest/rats-cursors/pull/2): Charcoal e Cream, cada uma para destros e canhotos.
+
 ## Contrato implementado
 
 - `catalog.json` contém o tamanho da grade, a sequência dos grupos e o catálogo ordenado. Cada entrada registra ID numérico, grupo, nome canônico, título e hotspot inteiro.
@@ -17,4 +19,4 @@ A compilação entrega quatro variantes vetoriais, temas Xcursor multiescala e p
 
 ## Revisão visual
 
-A conversa recuperada trouxe a especificação textual e os estudos de processamento. A comparação direta com a imagem da última prancha aprovada aguarda acesso à imagem original.
+O mantenedor aceitou a especificação textual como referência para integrar o catálogo inicial. [PR #1](https://github.com/Rats-Software-Nest/rats-cursors/pull/1)
