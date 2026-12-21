@@ -17,3 +17,9 @@ sphinx-build -W --keep-going -b html docs docs/_build/html
 O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha identifica a propriedade que precisa de correção. A compilação relê com libXcursor os sete tamanhos de cada cursor para verificar dimensões, ordem, hotspots, transparência e, em animações, duração dos quadros.
 
 Abra PR para `develop` a partir do worktree de implementação. Revise o diff e confira os checks **Catálogo SVG** e **Documentação** antes do merge. A política vigente do ecossistema permite revisão pelo próprio autor.
+
+## Publicar uma versão estável
+
+Registre o número em `VERSION` e a seção correspondente em `docs/changelog.md`. Promova `develop` para `main` por PR com os checks obrigatórios. O workflow **Release** compila os quatro pacotes, verifica os arquivos enviados ao rascunho e publica a tag no commit promovido. **Distribution** baixa os arquivos publicados e confere os hashes.
+
+Uma nova execução pode completar um rascunho com o mesmo commit e com arquivos idênticos. Se um arquivo divergir ou a tag apontar para outro commit, a execução interrompe a publicação para revisão do mantenedor.

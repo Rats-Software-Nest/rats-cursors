@@ -51,6 +51,11 @@ sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span 
 </div>
 <p>O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha identifica a propriedade que precisa de correção. A compilação relê com libXcursor os sete tamanhos de cada cursor para verificar dimensões, ordem, hotspots, transparência e, em animações, duração dos quadros.</p>
 <p>Abra PR para <code class="docutils literal notranslate"><span class="pre">develop</span></code> a partir do worktree de implementação. Revise o diff e confira os checks <strong>Catálogo SVG</strong> e <strong>Documentação</strong> antes do merge. A política vigente do ecossistema permite revisão pelo próprio autor.</p>
+<section id="publicar-uma-versao-estavel">
+<h2>Publicar uma versão estável<a class="headerlink" href="#publicar-uma-versao-estavel" title="Link para este cabeçalho">¶</a></h2>
+<p>Registre o número em <code class="docutils literal notranslate"><span class="pre">VERSION</span></code> e a seção correspondente em <code class="docutils literal notranslate"><span class="pre">docs/changelog.md</span></code>. Promova <code class="docutils literal notranslate"><span class="pre">develop</span></code> para <code class="docutils literal notranslate"><span class="pre">main</span></code> por PR com os checks obrigatórios. O workflow <strong>Release</strong> compila os quatro pacotes, verifica os arquivos enviados ao rascunho e publica a tag no commit promovido. <strong>Distribution</strong> baixa os arquivos publicados e confere os hashes.</p>
+<p>Uma nova execução pode completar um rascunho com o mesmo commit e com arquivos idênticos. Se um arquivo divergir ou a tag apontar para outro commit, a execução interrompe a publicação para revisão do mantenedor.</p>
+</section>
 </section>
 
 
@@ -84,7 +89,10 @@ sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span 
 <li class="toctree-l1"><a class="reference internal" href="../guide/xcursor.html">Compilar e instalar Xcursor</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../reference/catalog.html">Catálogo e hotspots</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../architecture/decisoes.html">Decisões e arquitetura</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">Contribuição e validação</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Contribuição e validação</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#publicar-uma-versao-estavel">Publicar uma versão estável</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../reference/license.html">Licenciamento e procedência</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
