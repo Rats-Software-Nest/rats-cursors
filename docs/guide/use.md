@@ -6,4 +6,4 @@ A prancha exibe cada fonte em 64 px e, ao lado, em 24 px sobre fundos escuro e c
 
 ![52 cursores organizados nos oito grupos, com hotspot e amostras em fundos escuro e claro](../_static/prancha.png)
 
-O pacote instalável de sistema e sua integração com o rats-desktop ficam para uma etapa posterior.
+O [guia Xcursor](xcursor.md) descreve os pacotes instaláveis e como ativá-los no desktop. A integração com o rats-desktop permanece uma etapa própria.
