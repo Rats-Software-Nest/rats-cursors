@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Seleção</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="9" y="9" width="46" height="46" rx="7" stroke-width="3" stroke-dasharray="5 5"/>
-    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M28 32 H36 M32 28 V36"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="9" width="46" height="46" rx="7" stroke-width="4.5" stroke-dasharray="7 7"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3.75" d="M25 32 H39 M32 25 V39"/>
   </g>
 </svg>

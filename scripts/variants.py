@@ -34,8 +34,8 @@ def prepend_transform(element, transform):
     element.set("transform", f"{transform} {previous}" if previous else transform)
 
 
-def prepare_variant(cursor, theme):
-    root = ET.parse(svg_file(cursor)).getroot()
+def prepare_variant(cursor, theme, size=GRID):
+    root = ET.parse(svg_file(cursor, size)).getroot()
     hotspot_x, hotspot_y = cursor["hotspot"]
     if theme.cream:
         inverted = {CREAM: CHARCOAL, CHARCOAL: CREAM}

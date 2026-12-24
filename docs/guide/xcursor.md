@@ -23,7 +23,7 @@ python scripts/xcursor.py
 python scripts/xcursor.py --static --output dist/xcursor-static
 ```
 
-Use um caminho novo em `--output` para recompilar. Em cada saída, `svg/` contém os 208 SVGs derivados, `themes/` contém os temas compilados e `packages/` reúne os quatro arquivos `.tar.gz` e o manifesto `SHA256SUMS`.
+Use um caminho novo em `--output` para recompilar. Em cada saída, `svg/` contém os 208 SVGs derivados e, em `small/`, os desenhos simplificados de cada variante, `themes/` contém os temas compilados e `packages/` reúne os quatro arquivos `.tar.gz` e o manifesto `SHA256SUMS`.
 
 Na compilação padrão, `wait`, `progress` e `background-task` usam 24 quadros por tamanho, com um ciclo de 1.000 ms e hotspot fixo. A opção `--static` usa uma imagem por tamanho em todos os cursores e fornece os mesmos quatro temas para movimento reduzido. Escolha o pacote animado ou estático de cada variante para instalar.
 

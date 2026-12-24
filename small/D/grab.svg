@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="34" data-hotspot-y="43">
+  <title>Capturar</title>
+  <g data-role="mirror" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23.54 36.7 L19.78 18.84 Q18.84 15.08 22.6 14.14 Q25.42 14.14 27.3 18.84 L29.18 26.36 L28.24 12.26 Q28.24 8.5 32 8.5 Q35.76 8.5 35.76 12.26 L36.7 25.42 L38.58 15.08 Q39.52 11.32 43.28 12.26 Q46.1 13.2 45.16 16.96 L43.28 28.24 L47.98 23.54 Q50.8 20.72 53.62 23.54 Q55.5 25.42 52.68 30.12 L48.92 41.4 Q47.98 51.74 41.4 55.5 H28.24 Q24.48 53.62 20.72 47.98 L12.26 38.58 Q10.38 34.82 13.2 32 Q16.96 30.12 23.54 36.7 Z"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3.75" d="M25 40 Q31 39 34 46"/>
+  </g>
+</svg>

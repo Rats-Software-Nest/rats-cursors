@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Linha</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="7" y="29" width="50" height="6" rx="3"/>
-    <path d="M32 7 Q33 7 34 8 L43 18 Q45 21 41 21 H23 Q19 21 21 18 L30 8 Q31 7 32 7 Z"/>
-    <path d="M32 57 Q31 57 30 56 L21 46 Q19 43 23 43 H41 Q45 43 43 46 L34 56 Q33 57 32 57 Z"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(90 32 32)">
+      <rect x="26.75" y="7" width="10.5" height="50" rx="4"/>
+      <path d="M19.5 19 V45 L6.5 32 Z"/>
+      <path d="M44.5 19 V45 L57.5 32 Z"/>
+    </g>
   </g>
 </svg>

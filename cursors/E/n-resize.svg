@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Norte</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M30 8 Q32 6 34 8 L46 21 Q49 24 45 24 H37 V52 Q37 56 32 56 Q27 56 27 52 V24 H19 Q15 24 18 21 Z"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30.12 9.44 Q32 7.56 33.88 9.44 L45.16 21.66 Q47.98 24.48 44.22 24.48 H36.7 V50.8 Q36.7 54.56 32 54.56 Q27.3 54.56 27.3 50.8 V24.48 H19.78 Q16.02 24.48 18.84 21.66 Z"/>
   </g>
 </svg>

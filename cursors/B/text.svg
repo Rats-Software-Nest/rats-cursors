@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Texto horizontal</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20 9 H44 Q48 9 48 13 Q48 17 44 17 H40 Q36 17 36 21 V43 Q36 47 40 47 H44 Q48 47 48 51 Q48 55 44 55 H20 Q16 55 16 51 Q16 47 20 47 H24 Q28 47 28 43 V21 Q28 17 24 17 H20 Q16 17 16 13 Q16 9 20 9 Z"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.72 10.38 H43.28 Q47.04 10.38 47.04 14.14 Q47.04 17.9 43.28 17.9 H39.52 Q35.76 17.9 35.76 21.66 V42.34 Q35.76 46.1 39.52 46.1 H43.28 Q47.04 46.1 47.04 49.86 Q47.04 53.62 43.28 53.62 H20.72 Q16.96 53.62 16.96 49.86 Q16.96 46.1 20.72 46.1 H24.48 Q28.24 46.1 28.24 42.34 V21.66 Q28.24 17.9 24.48 17.9 H20.72 Q16.96 17.9 16.96 14.14 Q16.96 10.38 20.72 10.38 Z"/>
   </g>
 </svg>

@@ -377,8 +377,8 @@
       "name": "pencil",
       "label": "Lápis",
       "hotspot": [
-        7,
-        57
+        8,
+        56
       ]
     },
     {
@@ -387,8 +387,8 @@
       "name": "brush",
       "label": "Pincel",
       "hotspot": [
-        7,
-        57
+        8,
+        56
       ]
     },
     {
@@ -397,8 +397,8 @@
       "name": "eraser",
       "label": "Borracha",
       "hotspot": [
-        16,
-        55
+        17,
+        54
       ]
     },
     {
@@ -407,8 +407,8 @@
       "name": "eyedropper",
       "label": "Conta-gotas",
       "hotspot": [
-        8,
-        56
+        9,
+        55
       ]
     },
     {

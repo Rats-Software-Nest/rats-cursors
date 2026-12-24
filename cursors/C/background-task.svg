@@ -1,14 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Processamento em segundo plano</title>
-  <g data-role="rotor" data-center="32 32" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="32" cy="10" r="3.5" fill="#D79921" stroke="#F0EDE5" stroke-width="2"/>
-    <circle cx="48" cy="16" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="54" cy="32" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="48" cy="48" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="32" cy="54" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="16" cy="48" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="10" cy="32" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
-    <circle cx="16" cy="16" r="3.4" fill="#282828" stroke="#F0EDE5" stroke-width="1.5"/>
+  <g data-role="rotor" data-center="32 32" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="12.5" r="6" fill="#D79921" stroke-width="3"/>
+    <circle cx="48.89" cy="22.25" r="6" fill="#28211C" stroke-width="3"/>
+    <circle cx="48.89" cy="41.75" r="6" fill="#28211C" stroke-width="3"/>
+    <circle cx="32" cy="51.5" r="6" fill="#28211C" stroke-width="3"/>
+    <circle cx="15.11" cy="41.75" r="6" fill="#28211C" stroke-width="3"/>
+    <circle cx="15.11" cy="22.25" r="6" fill="#28211C" stroke-width="3"/>
   </g>
 </svg>

@@ -72,10 +72,10 @@ A grade tem 64 × 64 unidades. Os hotspots usam coordenadas inteiras a partir do
 | 34 | `crosshair` | Precisão | (32, 32) |
 | 35 | `cross` | Cruz | (32, 32) |
 | 36 | `selection` | Seleção | (32, 32) |
-| 37 | `pencil` | Lápis | (7, 57) |
-| 38 | `brush` | Pincel | (7, 57) |
-| 39 | `eraser` | Borracha | (16, 55) |
-| 40 | `eyedropper` | Conta-gotas | (8, 56) |
+| 37 | `pencil` | Lápis | (8, 56) |
+| 38 | `brush` | Pincel | (8, 56) |
+| 39 | `eraser` | Borracha | (17, 54) |
+| 40 | `eyedropper` | Conta-gotas | (9, 55) |
 | 41 | `crop` | Recorte | (32, 32) |
 | 42 | `zoom-in` | Ampliar | (27, 26) |
 | 43 | `zoom-out` | Reduzir | (27, 26) |

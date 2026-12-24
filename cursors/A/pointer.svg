@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="25" data-hotspot-y="7">
   <title>Link</title>
-  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M22 36 V12 Q22 7 25 7 Q30 7 30 12 V25 Q34 21 38 25 L40 28 Q45 25 48 31 Q54 29 55 36 L55 43 Q55 52 48 58 H29 Q24 55 20 49 L12 39 Q9 34 13 32 Q16 30 22 36 Z"/>
-    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M30 25 V32 M39 28 V34 M48 32 V37"/>
+  <g data-role="mirror" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22.6 35.76 V13.2 Q22.6 8.5 25.42 8.5 Q30.12 8.5 30.12 13.2 V25.42 Q33.88 21.66 37.64 25.42 L39.52 28.24 Q44.22 25.42 47.04 31.06 Q52.68 29.18 53.62 35.76 L53.62 42.34 Q53.62 50.8 47.04 56.44 H29.18 Q24.48 53.62 20.72 47.98 L13.2 38.58 Q10.38 33.88 14.14 32 Q16.96 30.12 22.6 35.76 Z"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3" d="M30.12 25.42 V32 M38.58 28.24 V33.88 M47.04 32 V36.7"/>
   </g>
 </svg>

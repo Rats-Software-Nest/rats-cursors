@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="27" data-hotspot-y="26">
   <title>Reduzir</title>
-  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M35 39 L40 35 L55 48 Q59 53 55 57 Q52 59 48 55 Z"/>
-    <circle cx="27" cy="26" r="17" fill="#282828" stroke="#F0EDE5" stroke-width="2"/>
-    <path fill="none" stroke="#F0EDE5" stroke-width="3" d="M19 26 H35"/>
+  <g data-role="mirror" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34.82 38.58 L39.52 34.82 L53.62 47.04 Q57.38 51.74 53.62 55.5 Q50.8 57.38 47.04 53.62 Z"/>
+    <circle cx="27.3" cy="26.36" r="15.98" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3" d="M19.78 26.36 H34.82"/>
   </g>
 </svg>

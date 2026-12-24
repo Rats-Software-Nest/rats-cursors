@@ -11,9 +11,10 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SVG = "{http://www.w3.org/2000/svg}"
-CHARCOAL, CREAM, GOLD = "#282828", "#F0EDE5", "#D79921"
+CHARCOAL, CREAM, GOLD = "#28211C", "#EBDBB2", "#D79921"
 GROUP_SIZES = dict(zip("ABCDEFGH", (5, 2, 3, 4, 14, 5, 10, 9)))
 SIZES = (16, 24, 32, 48, 64, 96, 128)
+SMALL_LIMIT = 24
 PROCESSING = {"wait", "progress", "background-task"}
 
 
@@ -26,8 +27,13 @@ def load_catalog():
     return json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
 
 
-def svg_file(cursor):
-    return ROOT / "cursors" / cursor["group"] / f'{cursor["name"]}.svg'
+def svg_file(cursor, size=64):
+    """Localiza a fonte do tamanho pedido; até 24 px, usa o desenho simplificado quando existe."""
+    relative = Path(cursor["group"]) / f'{cursor["name"]}.svg'
+    small = ROOT / "small" / relative
+    if size <= SMALL_LIMIT and small.is_file():
+        return small
+    return ROOT / "cursors" / relative
 
 
 def render(path, size):
@@ -78,17 +84,21 @@ def validate():
     require(all(re.fullmatch(r"[a-z]+(?:-[a-z]+)*", name) for name in names), "Identificador inválido")
     paths = {svg_file(cursor) for cursor in cursors}
     require(paths == set((ROOT / "cursors").rglob("*.svg")), "SVGs ausentes ou fora do catálogo")
+    small = set((ROOT / "small").rglob("*.svg"))
+    require(small <= {svg_file(cursor, SMALL_LIMIT) for cursor in cursors},
+            "SVGs simplificados fora do catálogo")
 
     for cursor in cursors:
         coordinates = cursor["hotspot"]
         require(len(coordinates) == 2 and all(type(v) is int and 4 <= v < 60 for v in coordinates),
                 f"Hotspot inválido em {cursor['name']}")
-        inspect_svg(svg_file(cursor), cursor)
+        for path in {svg_file(cursor), svg_file(cursor, SMALL_LIMIT)}:
+            inspect_svg(path, cursor)
 
     for size in SIZES:
         seen = {}
         for cursor in cursors:
-            path = svg_file(cursor)
+            path = svg_file(cursor, size)
             image = render(path, size)
             alpha = image.getchannel("A")
             bounds = alpha.getbbox()
@@ -100,7 +110,7 @@ def validate():
             require(digest not in seen, f"{path}: desenho duplicado de {seen.get(digest)} em {size} px")
             seen[digest] = path
 
-    print("52 SVGs validados em 7 tamanhos (364 renderizações).")
+    print(f"52 SVGs e {len(small)} desenhos simplificados validados em 7 tamanhos (364 renderizações).")
 
 
 if __name__ == "__main__":
