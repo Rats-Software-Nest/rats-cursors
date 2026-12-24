@@ -1,0 +1,12 @@
+body, div.body, div.document, div.sphinxsidebar {
+    background: #28211c;
+    color: #ebdbb2;
+    font-family: "Monaspice Xe Nerd Font Mono", monospace;
+}
+div.body h1, div.body h2, div.body h3, div.sphinxsidebar h3 {
+    background: #322a24;
+    color: #d79921;
+    border-color: #50443a;
+}
+a, div.sphinxsidebar a { color: #83a598; }
+pre { background: #322a24; color: #ebdbb2; border-color: #50443a; }
