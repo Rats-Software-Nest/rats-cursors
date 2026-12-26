@@ -14,7 +14,7 @@ python scripts/board.py --font "$(fc-match -f '%{file}' 'MonaspiceXe Nerd Font M
 sphinx-build -W --keep-going -b html docs docs/_build/html
 ```
 
-O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha identifica a propriedade que precisa de correção. A compilação relê com libXcursor os sete tamanhos de cada cursor para verificar dimensões, ordem, hotspots, transparência e, em animações, duração dos quadros.
+O validador compara os SVGs com o catálogo e verifica a grade, a paleta, os hotspots, as margens e os desenhos distintos nos sete tamanhos definidos para a família. Se o cursor tiver uma versão em `small/`, atualize os dois arquivos. Após mudar um desenho, abra a prancha e confira a função, a orientação e a legibilidade de cada item editado. O relatório de falha identifica a propriedade que precisa de correção. A compilação relê com libXcursor os sete tamanhos de cada cursor para verificar dimensões, ordem, hotspots, transparência e, em animações, duração dos quadros.
 
 Abra PR para `develop` a partir do worktree de implementação. Revise o diff e confira os checks **Catálogo SVG** e **Documentação** antes do merge. A política vigente do ecossistema permite revisão pelo próprio autor.
 
