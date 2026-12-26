@@ -12,7 +12,7 @@ import sys
 import tarfile
 from tempfile import TemporaryDirectory
 
-from validate import PROCESSING, ROOT, SIZES, load_catalog, render_svg, require
+from validate import PROCESSING, ROOT, SIZES, load_catalog, render_svg, require, svg_file
 from variants import FPS, THEMES, frame_svgs, prepare_variant, raster_hotspot
 
 ALIASES = {
@@ -101,19 +101,30 @@ def verify_binary(lib, path, expected):
 
 
 def compile_cursor(lib, path, variants_dir, cursor, theme, staging, animate):
-    variant, hotspot = prepare_variant(cursor, theme)
     name = cursor["name"]
-    frames = list(frame_svgs(variant, animate))
     expected_count = FPS if animate and name in PROCESSING else 1
-    require(len(frames) == expected_count, f"{name}: identificação da animação incorreta")
-    if expected_count > 1:
-        require(sum(delay for _, delay in frames) == 1000 and len({svg for svg, _ in frames}) == FPS,
-                f"{name}: ciclo da animação incorreto")
-    (variants_dir / f"{name}.svg").write_bytes(frames[0][0] + b"\n")
+    sources = {}
+    for size in SIZES:
+        source = svg_file(cursor, size)
+        if source in sources:
+            continue
+        variant, hotspot = prepare_variant(cursor, theme, size)
+        frames = list(frame_svgs(variant, animate))
+        require(len(frames) == expected_count, f"{name}: identificação da animação incorreta")
+        if expected_count > 1:
+            require(sum(delay for _, delay in frames) == 1000 and len({svg for svg, _ in frames}) == FPS,
+                    f"{name}: ciclo da animação incorreto")
+        sources[source] = frames, hotspot
+        # O artefato repete a estrutura das fontes: <grupo>/ e small/<grupo>/.
+        parent = variants_dir / source.parent.relative_to(ROOT / "cursors") if source == svg_file(cursor) \
+            else variants_dir / source.parent.relative_to(ROOT)
+        parent.mkdir(parents=True, exist_ok=True)
+        (parent / f"{name}.svg").write_bytes(frames[0][0] + b"\n")
 
     config = []
     expected = []
     for size in SIZES:
+        frames, hotspot = sources[svg_file(cursor, size)]
         x, y = raster_hotspot(hotspot, size)
         require(0 <= x < size and 0 <= y < size, f"{name}: hotspot fora de {size} px")
         for number, (source, delay) in enumerate(frames):
@@ -188,10 +199,8 @@ def build(output, animate):
             variants_dir = result / "svg" / theme.name
             theme_frames = 0
             for cursor in catalog:
-                group_dir = variants_dir / cursor["group"]
-                group_dir.mkdir(parents=True, exist_ok=True)
                 theme_frames += compile_cursor(
-                    lib, binaries / cursor["name"], group_dir, cursor, theme, staging, animate,
+                    lib, binaries / cursor["name"], variants_dir, cursor, theme, staging, animate,
                 )
             for target, alias_names in ALIASES.items():
                 for name in alias_names:

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Mover</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 6 L42 16 Q43 18 40 18 H37 V27 H46 V24 Q46 21 48 22 L58 32 L48 42 Q46 43 46 40 V37 H37 V46 H40 Q43 46 42 48 L32 58 L22 48 Q21 46 24 46 H27 V37 H18 V40 Q18 43 16 42 L6 32 L16 22 Q18 21 18 24 V27 H27 V18 H24 Q21 18 22 16 Z"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 7.56 L41.4 16.96 Q42.34 18.84 39.52 18.84 H36.7 V27.3 H45.16 V24.48 Q45.16 21.66 47.04 22.6 L56.44 32 L47.04 41.4 Q45.16 42.34 45.16 39.52 V36.7 H36.7 V45.16 H39.52 Q42.34 45.16 41.4 47.04 L32 56.44 L22.6 47.04 Q21.66 45.16 24.48 45.16 H27.3 V36.7 H18.84 V39.52 Q18.84 42.34 16.96 41.4 L7.56 32 L16.96 22.6 Q18.84 21.66 18.84 24.48 V27.3 H27.3 V18.84 H24.48 Q21.66 18.84 22.6 16.96 Z"/>
   </g>
 </svg>

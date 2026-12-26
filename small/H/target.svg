@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="32" data-hotspot-y="32">
+  <title>Mira</title>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="22"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="5" d="M32 6.5 V18 M32 46 V57.5 M6.5 32 H18 M46 32 H57.5"/>
+    <circle cx="32" cy="32" r="6" fill="#EBDBB2" stroke="none"/>
+  </g>
+</svg>

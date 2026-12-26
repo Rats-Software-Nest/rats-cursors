@@ -1,6 +1,6 @@
 import unittest
 
-from validate import CHARCOAL, CREAM, GOLD, PROCESSING, SIZES, load_catalog, render_svg
+from validate import CHARCOAL, CREAM, GOLD, PROCESSING, SIZES, load_catalog, render_svg, svg_file
 from variants import FPS, THEMES, find_role, frame_svgs, prepare_variant, raster_hotspot
 
 CURSORS = {cursor["name"]: cursor for cursor in load_catalog()["cursors"]}
@@ -23,14 +23,26 @@ class VariantsTest(unittest.TestCase):
                           for svg in (right_svg, left_svg)]
                 self.assertEqual(images[0] != images[1], name in MIRRORED)
 
+    def test_small_drawings_follow_variants(self):
+        _, _, left, cream_left = THEMES
+        small = [cursor for cursor in CURSORS.values() if svg_file(cursor, 24) != svg_file(cursor)]
+        self.assertTrue(small)
+        for cursor in small:
+            with self.subTest(name=cursor["name"]):
+                for theme in (left, cream_left):
+                    root, hotspot = prepare_variant(cursor, theme, 24)
+                    self.assertEqual(hotspot, prepare_variant(cursor, theme)[1])
+                    self.assertEqual(find_role(root, "mirror") is not None, cursor["name"] in MIRRORED)
+                self.assertEqual(svg_file(cursor, 32), svg_file(cursor))
+
     def test_badges_do_not_mirror_symbols(self):
         _, _, left, _ = THEMES
         help_svg, _ = prepare_variant(CURSORS["help"], left)
         progress_svg, _ = prepare_variant(CURSORS["progress"], left)
-        self.assertEqual(find_role(help_svg, "badge").attrib["transform"], "translate(-28 0)")
+        self.assertEqual(find_role(help_svg, "badge").attrib["transform"], "translate(-24 0)")
         self.assertNotIn("transform", find_role(help_svg, "badge")[1].attrib)
-        self.assertEqual(find_role(progress_svg, "badge").attrib["transform"], "translate(-30 0)")
-        self.assertEqual(find_role(progress_svg, "rotor").attrib["data-center"], "47 47")
+        self.assertEqual(find_role(progress_svg, "badge").attrib["transform"], "translate(-24 0)")
+        self.assertEqual(find_role(progress_svg, "rotor").attrib["data-center"], "44 44")
 
     def test_cream_swaps_fill_and_outline_but_keeps_gold(self):
         _, cream, _, cream_left = THEMES

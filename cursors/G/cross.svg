@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
      data-hotspot-x="32" data-hotspot-y="32">
   <title>Cruz</title>
-  <g fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M28 12 Q28 8 32 8 Q36 8 36 12 V28 H52 Q56 28 56 32 Q56 36 52 36 H36 V52 Q36 56 32 56 Q28 56 28 52 V36 H12 Q8 36 8 32 Q8 28 12 28 H28 Z"/>
+  <g fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26.75 10 Q26.75 6.5 30.25 6.5 H33.75 Q37.25 6.5 37.25 10 V26.75 H54 Q57.5 26.75 57.5 30.25 V33.75 Q57.5 37.25 54 37.25 H37.25 V54 Q37.25 57.5 33.75 57.5 H30.25 Q26.75 57.5 26.75 54 V37.25 H10 Q6.5 37.25 6.5 33.75 V30.25 Q6.5 26.75 10 26.75 H26.75 Z"/>
   </g>
 </svg>

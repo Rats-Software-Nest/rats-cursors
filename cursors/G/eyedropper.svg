@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
-     data-hotspot-x="8" data-hotspot-y="56">
+     data-hotspot-x="9" data-hotspot-y="55">
   <title>Conta-gotas</title>
-  <g data-role="mirror" fill="#282828" stroke="#F0EDE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M8 56 L12 44 L34 22 L31 18 Q29 15 32 12 Q34 10 37 12 L41 15 L47 9 Q52 4 57 9 Q61 13 56 18 L50 24 L53 28 Q55 31 53 34 Q50 37 47 34 L43 30 L20 52 Z"/>
-    <path fill="none" stroke="#F0EDE5" stroke-width="2" d="M34 22 L43 30 M14 44 L20 50"/>
+  <g data-role="mirror" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.44 54.56 L13.2 43.28 L33.88 22.6 L31.06 18.84 Q29.18 16.02 32 13.2 Q33.88 11.32 36.7 13.2 L40.46 16.02 L46.1 10.38 Q50.8 5.68 55.5 10.38 Q59.26 14.14 54.56 18.84 L48.92 24.48 L51.74 28.24 Q53.62 31.06 51.74 33.88 Q48.92 36.7 46.1 33.88 L42.34 30.12 L20.72 50.8 Z"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3" d="M33.88 22.6 L42.34 30.12 M15.08 43.28 L20.72 48.92"/>
   </g>
 </svg>

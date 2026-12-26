@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     data-hotspot-x="34" data-hotspot-y="37">
+  <title>Arrastando</title>
+  <g data-role="mirror" fill="#28211C" stroke="#EBDBB2" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17.9 33.88 L17.9 24.48 Q17.9 19.78 22.6 19.78 Q23.54 14.14 28.24 15.08 Q31.06 10.38 35.76 14.14 Q41.4 12.26 44.22 17.9 Q49.86 17.9 50.8 24.48 L49.86 38.58 Q48.92 47.98 42.34 53.62 H26.36 Q21.66 51.74 18.84 46.1 L13.2 36.7 Q12.26 32 17.9 33.88 Z"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="3.75" d="M28 16 V25 M36 15 V25 M44.5 19 V26"/>
+  </g>
+</svg>

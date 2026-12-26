@@ -4,7 +4,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from validate import ROOT, load_catalog, render, svg_file
+from validate import CHARCOAL, CREAM, GOLD, ROOT, load_catalog, render, svg_file
 
 WIDTH, HEIGHT = 1494, 1330
 MARGIN, STEP = 49, 140
@@ -27,11 +27,10 @@ def board(output, font_path):
 
     def tile(cursor, x, y):
         draw.rounded_rectangle((x, y, x + 131, y + 106), radius=9, fill=PANEL, outline=BORDER)
-        path = svg_file(cursor)
-        original = render(path, 64)
-        small = render(path, 24)
+        original = render(svg_file(cursor), 64)
+        small = render(svg_file(cursor, 24), 24)
         image.paste(original, (x + 9, y + 8), original)
-        for offset, background in ((10, "#141414"), (41, "#F0EDE5")):
+        for offset, background in ((10, "#141414"), (41, "#FFFFFF")):
             draw.rounded_rectangle((x + 87, y + offset, x + 114, y + offset + 27),
                                    radius=4, fill=background)
             image.paste(small, (x + 89, y + offset + 2), small)
@@ -62,7 +61,7 @@ def board(output, font_path):
     group("G", 5, 792, 5)
     group("H", 0, 1072, 9)
     draw.line((MARGIN, 1240, WIDTH - MARGIN, 1240), fill=BORDER, width=1)
-    for index, (color, label) in enumerate((("#282828", "Carvão"), ("#F0EDE5", "Creme"), (ACCENT, "Dourado"))):
+    for index, (color, label) in enumerate(((CHARCOAL, "Carvão"), (CREAM, "Creme"), (GOLD, "Dourado"))):
         x = MARGIN + 228 * index
         draw.rounded_rectangle((x, 1264, x + 31, 1295), radius=6, fill=color, outline=MUTED)
         text(x + 44, 1273, f"{label} {color}", 14)
